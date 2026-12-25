@@ -4,7 +4,7 @@ Dreamscape Studio is an 18+ Windows desktop app that turns the videos and music 
 
 ## Download
 
-The first public version (v0.1) is coming very soon. From opening day, the official Windows installer is available from:
+Version 0.2 is the first public release. Download the official Windows installer from itch.io:
 
 https://dreamscapestudioapp.itch.io/dreamscape-studio
 
@@ -30,7 +30,7 @@ If you use [Stash](https://stashapp.cc), Dreamscape Studio can build sessions fr
 - Website: https://dreamscapestudio.app/
 - Discord: https://discord.gg/KycZdBCHSa
 - Patreon: https://www.patreon.com/cw/DreamscapeStudioApp
-- Privacy: https://dreamscapestudio.app/privacy.html
+- Privacy: https://dreamscapestudio.app/privacy
 
 ## Privacy
 
@@ -38,10 +38,10 @@ If you use [Stash](https://stashapp.cc), Dreamscape Studio can build sessions fr
 - Optional account, community metadata, diagnostics, feedback and update features can contact Dreamscape Studio services as described in the Privacy Policy.
 - No adult videos or third-party adult media are included.
 - Please don't share private media, raw logs, tokens, or screenshots that show private folder paths.
-- Windows may show a warning when you install, because the installer is not code-signed yet.
+- Windows may show a warning when you install, because the installer is not code-signed.
 
-## Support
+## Community & support
 
-Join the Dreamscape Studio Discord for release notes, setup help, feedback and bug reports.
+Join the Dreamscape Studio community on [Discord](https://discord.gg/KycZdBCHSa). Chat with other users, share ideas, get setup help, and keep up with release news. Feedback and bug reports are welcome too.
 
 **18+ only. Adult creator tool.**
