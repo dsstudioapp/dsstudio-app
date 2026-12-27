@@ -1,6 +1,10 @@
 # Dreamscape Studio
 
-Dreamscape Studio is an 18+ Windows desktop app that turns the videos and music on your PC into fresh Cock Hero sessions, cut to the music, with one click.
+Dreamscape Studio is a Cock Hero generator for Windows. It turns the videos and music on your PC into fresh Cock Hero sessions, cut to the music, with one click. 18+ only.
+
+- **Two game modes:** Dreamscape builds a session round by round. Trance Hero follows one long DJ mix.
+- **Automatic beat meter:** it is made from the music, and you can pause and seek like in any video.
+- **The Handy:** it follows the beat, no funscript needed.
 
 ## Download
 
@@ -23,11 +27,13 @@ If you use [Stash](https://stashapp.cc), Dreamscape Studio can build sessions fr
 
 - It reads Stash only through the Stash API, with your own API key.
 - It never opens or changes the Stash database directly.
-- It writes markers back to Stash only when you choose to.
+- Version 0.2 reads Stash and writes nothing to it.
 
 ## Official links
 
 - Website: https://dreamscapestudio.app/
+- Guides: https://dreamscapestudio.app/guides/
+- Help: https://dreamscapestudio.app/help/
 - Discord: https://discord.gg/KycZdBCHSa
 - Patreon: https://www.patreon.com/cw/DreamscapeStudioApp
 - Privacy: https://dreamscapestudio.app/privacy
